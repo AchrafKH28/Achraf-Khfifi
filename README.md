@@ -23,6 +23,21 @@ I'm a **Front-End Developer & Freelancer** who builds modern, responsive, and hi
 🌍 Available for freelance projects  
 
 ---
+### 🧠 Programming Languages
+- JavaScript
+- Python
+- C++
+#### 🛠 Tools & Workflow
+- Git & GitHub  
+- Figma to Code  
+- npm / yarn  
+- VS Code  
+
+#### 🌐 Web Performance & Integration
+- REST APIs  
+- SEO Basics  
+- Performance Optimization  
+- Accessibility (a11y)
 
 ### 🚀 Tech Stack
 
